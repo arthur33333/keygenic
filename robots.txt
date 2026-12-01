@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://keygenic.netlify.app/sitemap.xml
